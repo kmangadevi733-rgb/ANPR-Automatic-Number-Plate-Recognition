@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Reports | ANPR{% endblock %}{% block content %}
+<h2>Violation reports</h2><div class="alert alert-info">Total violation records: <strong>{{ total }}</strong>. Records should be reviewed by an authorized human before any enforcement action.</div>
+<div class="card"><div class="card-body table-responsive"><table class="table"><thead><tr><th>Date</th><th>Plate</th><th>Type</th><th>Status</th></tr></thead><tbody>
+{% for v in rows %}<tr><td>{{ v.created_at.strftime('%Y-%m-%d %H:%M') }}</td><td>{{ v.registration_number or 'Unknown' }}</td><td>{{ v.violation_type }}</td><td>{{ v.status }}</td></tr>{% else %}<tr><td colspan="4">No reports available.</td></tr>{% endfor %}
+</tbody></table></div></div>{% endblock %}

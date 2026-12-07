@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+database/*.db
+static/uploads/*
+static/results/*
+runs/
+dataset/
+models/*.pt
