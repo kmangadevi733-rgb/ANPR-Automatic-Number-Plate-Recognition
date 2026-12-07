@@ -117,13 +117,15 @@ http://127.0.0.1:5000/
 Add your actual application screenshots here.
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-07 at 7 45 30 PM" src="https://github.com/user-attachments/assets/7036f318-b43c-4a26-a93f-d72ac041ae51" />
+
 
 ### Image Number Plate Detection
-![Image Detection](screenshots/image_detection.png)
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-07 at 7 46 34 PM" src="https://github.com/user-attachments/assets/f6ad9fc9-e64e-4a60-b608-56af37b24a8b" />
 
-### Video Number Plate Detection
-![Video Detection](screenshots/video_detection.png)
+
+### Demo Video Number Plate Detection
+
 
 ## 🎯 Project Objectives
 
