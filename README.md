@@ -125,7 +125,7 @@ Add your actual application screenshots here.
 
 
 ### Demo Video Number Plate Detection
-
+https://youtu.be/iE88N2-0J3c
 
 ## 🎯 Project Objectives
 
